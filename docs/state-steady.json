@@ -1,7 +1,7 @@
 {
  "started_at": "2026-11-16T09:30:44+05:30",
  "starting_capital": 1000000.0,
- "cash": 83183.19425662502,
+ "cash": 84233.19425662502,
  "positions": {
   "NEULANDLAB.NS": {
    "qty": 2,
@@ -10,9 +10,9 @@
    "last_buy": "2026-11-23T20:44:38+05:30",
    "ref": [
     "2026-12-02",
-    21270.0
+    21520.0
    ],
-   "last_price": 21620.0
+   "last_price": 21720.0
   },
   "CRAFTSMAN.NS": {
    "qty": 4,
@@ -21,9 +21,9 @@
    "last_buy": "2026-11-30T21:32:44+05:30",
    "ref": [
     "2026-12-02",
-    12210.0
+    12063.0
    ],
-   "last_price": 12171.0
+   "last_price": 12368.0
   },
   "NAVINFLUOR.NS": {
    "qty": 4,
@@ -32,9 +32,9 @@
    "last_buy": "2026-11-23T20:44:38+05:30",
    "ref": [
     "2026-12-02",
-    10609.0
+    10910.0
    ],
-   "last_price": 10717.0
+   "last_price": 10785.0
   },
   "FLUOROCHEM.NS": {
    "qty": 9,
@@ -43,9 +43,9 @@
    "last_buy": "2026-11-23T20:44:38+05:30",
    "ref": [
     "2026-12-02",
-    4789.5
+    4872.2001953125
    ],
-   "last_price": 4906.5
+   "last_price": 4981.89990234375
   },
   "LAURUSLABS.NS": {
    "qty": 19,
@@ -56,7 +56,7 @@
     "2026-12-02",
     2571.39990234375
    ],
-   "last_price": 2540.60009765625
+   "last_price": 2553.0
   },
   "LALPATHLAB.NS": {
    "qty": 24,
@@ -67,7 +67,7 @@
     "2026-12-02",
     1990.800048828125
    ],
-   "last_price": 2029.9000244140625
+   "last_price": 1992.9000244140625
   },
   "SAILIFE.NS": {
    "qty": 25,
@@ -78,7 +78,7 @@
     "2026-12-02",
     1877.5
    ],
-   "last_price": 1879.5999755859375
+   "last_price": 1855.5999755859375
   },
   "NUVAMA.NS": {
    "qty": 26,
@@ -89,7 +89,7 @@
     "2026-12-02",
     1853.5
    ],
-   "last_price": 1844.5999755859375
+   "last_price": 1854.0
   },
   "AETHER.NS": {
    "qty": 28,
@@ -100,7 +100,7 @@
     "2026-12-02",
     1917.5999755859375
    ],
-   "last_price": 1919.199951171875
+   "last_price": 1934.5999755859375
   },
   "PVRINOX.NS": {
    "qty": 30,
@@ -111,7 +111,7 @@
     "2026-12-02",
     1669.9000244140625
    ],
-   "last_price": 1654.5999755859375
+   "last_price": 1665.5999755859375
   },
   "SHYAMMETL.NS": {
    "qty": 36,
@@ -122,7 +122,7 @@
     "2026-12-02",
     1360.4000244140625
    ],
-   "last_price": 1367.300048828125
+   "last_price": 1364.300048828125
   },
   "SONACOMS.NS": {
    "qty": 52,
@@ -133,7 +133,7 @@
     "2026-12-02",
     939.1500244140625
    ],
-   "last_price": 955.2000122070312
+   "last_price": 969.0
   },
   "ABDL.NS": {
    "qty": 46,
@@ -142,9 +142,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-02",
-    872.2000122070312
+    881.4000244140625
    ],
-   "last_price": 875.2000122070312
+   "last_price": 898.0999755859375
   },
   "HONASA.NS": {
    "qty": 93,
@@ -153,9 +153,9 @@
    "last_buy": "2026-11-30T21:32:44+05:30",
    "ref": [
     "2026-12-02",
-    524.0499877929688
+    538.9000244140625
    ],
-   "last_price": 544.7000122070312
+   "last_price": 548.0
   },
   "WELSPUNLIV.NS": {
    "qty": 143,
@@ -166,17 +166,17 @@
     "2026-12-02",
     288.75
    ],
-   "last_price": 289.0
+   "last_price": 291.04998779296875
   },
   "ANANDRATHI.NS": {
    "qty": 21,
    "avg_price": 2420.0,
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
-   "last_price": 2421.10009765625,
+   "last_price": 2425.0,
    "ref": [
     "2026-12-02",
-    2442.0
+    2420.0
    ]
   },
   "CYIENT.NS": {
@@ -184,7 +184,7 @@
    "avg_price": 1226.0,
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
-   "last_price": 1281.0,
+   "last_price": 1320.4000244140625,
    "ref": [
     "2026-12-02",
     1225.800048828125
@@ -195,7 +195,7 @@
    "avg_price": 913.9500122070312,
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
-   "last_price": 906.9000244140625,
+   "last_price": 901.9000244140625,
    "ref": [
     "2026-12-02",
     921.0
@@ -206,7 +206,7 @@
    "avg_price": 724.5999755859375,
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
-   "last_price": 721.0,
+   "last_price": 712.4000244140625,
    "ref": [
     "2026-12-02",
     720.25
@@ -217,7 +217,7 @@
    "avg_price": 360.79998779296875,
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
-   "last_price": 358.8500061035156,
+   "last_price": 365.0,
    "ref": [
     "2026-12-02",
     360.3999938964844
@@ -768,6 +768,12 @@
    "value": 1046881.3,
    "pct": 4.688,
    "benchmark_pct": 0.651
+  },
+  {
+   "time": "2026-12-03T18:00:36+05:30",
+   "value": 1053617.84,
+   "pct": 5.362,
+   "benchmark_pct": 0.592
   }
  ],
  "last_rebalance": "2026-12",
@@ -1223,9 +1229,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 20997.0,
-   "price": 21620.0,
-   "value": 43240.0,
-   "pnl_pct": 2.97
+   "price": 21720.0,
+   "value": 43440.0,
+   "pnl_pct": 3.44
   },
   {
    "ticker": "CRAFTSMAN",
@@ -1234,9 +1240,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-30T21:32:44+05:30",
    "avg_price": 11418.75,
-   "price": 12171.0,
-   "value": 48684.0,
-   "pnl_pct": 6.59
+   "price": 12368.0,
+   "value": 49472.0,
+   "pnl_pct": 8.31
   },
   {
    "ticker": "NAVINFLUOR",
@@ -1245,9 +1251,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 10103.38,
-   "price": 10717.0,
-   "value": 42868.0,
-   "pnl_pct": 6.07
+   "price": 10785.0,
+   "value": 43140.0,
+   "pnl_pct": 6.75
   },
   {
    "ticker": "FLUOROCHEM",
@@ -1256,9 +1262,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 4732.37,
-   "price": 4906.5,
-   "value": 44158.5,
-   "pnl_pct": 3.68
+   "price": 4981.9,
+   "value": 44837.1,
+   "pnl_pct": 5.27
   },
   {
    "ticker": "LAURUSLABS",
@@ -1267,9 +1273,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 2402.75,
-   "price": 2540.6,
-   "value": 48271.4,
-   "pnl_pct": 5.74
+   "price": 2553.0,
+   "value": 48507.0,
+   "pnl_pct": 6.25
   },
   {
    "ticker": "LALPATHLAB",
@@ -1278,9 +1284,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-30T21:32:44+05:30",
    "avg_price": 1983.55,
-   "price": 2029.9,
-   "value": 48717.6,
-   "pnl_pct": 2.34
+   "price": 1992.9,
+   "value": 47829.6,
+   "pnl_pct": 0.47
   },
   {
    "ticker": "SAILIFE",
@@ -1289,9 +1295,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 1828.46,
-   "price": 1879.6,
-   "value": 46990.0,
-   "pnl_pct": 2.8
+   "price": 1855.6,
+   "value": 46390.0,
+   "pnl_pct": 1.48
   },
   {
    "ticker": "NUVAMA",
@@ -1300,9 +1306,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 1815.37,
-   "price": 1844.6,
-   "value": 47959.6,
-   "pnl_pct": 1.61
+   "price": 1854.0,
+   "value": 48204.0,
+   "pnl_pct": 2.13
   },
   {
    "ticker": "AETHER",
@@ -1311,9 +1317,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 1670.54,
-   "price": 1919.2,
-   "value": 53737.6,
-   "pnl_pct": 14.88
+   "price": 1934.6,
+   "value": 54168.8,
+   "pnl_pct": 15.81
   },
   {
    "ticker": "PVRINOX",
@@ -1322,9 +1328,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-30T21:32:44+05:30",
    "avg_price": 1643.42,
-   "price": 1654.6,
-   "value": 49638.0,
-   "pnl_pct": 0.68
+   "price": 1665.6,
+   "value": 49968.0,
+   "pnl_pct": 1.35
   },
   {
    "ticker": "SHYAMMETL",
@@ -1333,9 +1339,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 1308.07,
-   "price": 1367.3,
-   "value": 49222.8,
-   "pnl_pct": 4.53
+   "price": 1364.3,
+   "value": 49114.8,
+   "pnl_pct": 4.3
   },
   {
    "ticker": "SONACOMS",
@@ -1344,9 +1350,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-23T20:44:38+05:30",
    "avg_price": 910.63,
-   "price": 955.2,
-   "value": 49670.4,
-   "pnl_pct": 4.89
+   "price": 969.0,
+   "value": 50388.0,
+   "pnl_pct": 6.41
   },
   {
    "ticker": "ABDL",
@@ -1355,9 +1361,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 762.8,
-   "price": 875.2,
-   "value": 40259.2,
-   "pnl_pct": 14.74
+   "price": 898.1,
+   "value": 41312.6,
+   "pnl_pct": 17.74
   },
   {
    "ticker": "HONASA",
@@ -1366,9 +1372,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-30T21:32:44+05:30",
    "avg_price": 516.99,
-   "price": 544.7,
-   "value": 50657.1,
-   "pnl_pct": 5.36
+   "price": 548.0,
+   "value": 50964.0,
+   "pnl_pct": 6.0
   },
   {
    "ticker": "WELSPUNLIV",
@@ -1377,9 +1383,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 247.36,
-   "price": 289.0,
-   "value": 41327.0,
-   "pnl_pct": 16.83
+   "price": 291.05,
+   "value": 41620.15,
+   "pnl_pct": 17.66
   },
   {
    "ticker": "ANANDRATHI",
@@ -1388,9 +1394,9 @@
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
    "avg_price": 2420.0,
-   "price": 2421.1,
-   "value": 50843.1,
-   "pnl_pct": 0.05
+   "price": 2425.0,
+   "value": 50925.0,
+   "pnl_pct": 0.21
   },
   {
    "ticker": "CYIENT",
@@ -1399,9 +1405,9 @@
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
    "avg_price": 1226.0,
-   "price": 1281.0,
-   "value": 53802.0,
-   "pnl_pct": 4.49
+   "price": 1320.4,
+   "value": 55456.8,
+   "pnl_pct": 7.7
   },
   {
    "ticker": "INDHOTEL",
@@ -1410,9 +1416,9 @@
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
    "avg_price": 913.95,
-   "price": 906.9,
-   "value": 50786.4,
-   "pnl_pct": -0.77
+   "price": 901.9,
+   "value": 50506.4,
+   "pnl_pct": -1.32
   },
   {
    "ticker": "LENSKART",
@@ -1421,9 +1427,9 @@
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
    "avg_price": 724.6,
-   "price": 721.0,
-   "value": 51191.0,
-   "pnl_pct": -0.5
+   "price": 712.4,
+   "value": 50580.4,
+   "pnl_pct": -1.68
   },
   {
    "ticker": "NYKAA",
@@ -1432,9 +1438,9 @@
    "bought_at": "2026-12-02T13:22:20+05:30",
    "last_buy": "2026-12-02T13:22:20+05:30",
    "avg_price": 360.8,
-   "price": 358.85,
-   "value": 51674.4,
-   "pnl_pct": -0.54
+   "price": 365.0,
+   "value": 52560.0,
+   "pnl_pct": 1.16
   }
  ],
  "model": {
@@ -1472,10 +1478,10 @@
   "description": "The bot picks from the Nifty MidSmallcap 400 index. From the stocks in an uptrend it holds the 20 calmest stocks among the top third by 6-month rise. Stocks are re-picked monthly. At most 4 stocks may come from one industry. It invests less when the market is unusually jumpy (checked weekly). Idle cash is assumed to earn 6% a year, as in a liquid fund. No trading fees are charged. Prices from Yahoo Finance (may be delayed ~15 min).",
   "listed": 2391
  },
- "updated_at": "2026-12-03T09:43:03+05:30",
+ "updated_at": "2026-12-03T18:00:36+05:30",
  "demo": false,
  "interest_earned": 615.3807152128775,
- "dividends_earned": 4146.98036193848,
+ "dividends_earned": 5196.980361938472,
  "dividends": [
   {
    "day": "2026-11-17",
@@ -1539,6 +1545,20 @@
    "qty": 93,
    "per_share": 7.85,
    "cash": 730.05
+  },
+  {
+   "day": "2026-12-03",
+   "ticker": "CRAFTSMAN",
+   "qty": 4,
+   "per_share": 147.0,
+   "cash": 588.0
+  },
+  {
+   "day": "2026-12-03",
+   "ticker": "ANANDRATHI",
+   "qty": 21,
+   "per_share": 22.0,
+   "cash": 462.0
   }
  ],
  "adjustments": [
