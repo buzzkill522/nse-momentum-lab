@@ -1,7 +1,7 @@
 {
  "started_at": "2026-11-16T09:30:44+05:30",
  "starting_capital": 1000000.0,
- "cash": 43777.93403008827,
+ "cash": 44224.13758233437,
  "positions": {
   "PTCIL.NS": {
    "qty": 2,
@@ -12,7 +12,7 @@
     "2026-12-15",
     24875.0
    ],
-   "last_price": 25560.0
+   "last_price": 25265.0
   },
   "CRAFTSMAN.NS": {
    "qty": 4,
@@ -32,9 +32,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-15",
-    11726.0
+    11776.0
    ],
-   "last_price": 11634.0
+   "last_price": 11689.0
   },
   "SANSERA.NS": {
    "qty": 10,
@@ -45,7 +45,7 @@
     "2026-12-15",
     5413.10009765625
    ],
-   "last_price": 5260.10009765625
+   "last_price": 5271.7001953125
   },
   "ACUTAAS.NS": {
    "qty": 12,
@@ -56,7 +56,7 @@
     "2026-12-15",
     4189.7001953125
    ],
-   "last_price": 4207.39990234375
+   "last_price": 4205.0
   },
   "CPPLUS.NS": {
    "qty": 12,
@@ -65,9 +65,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-15",
-    4410.0
+    4428.0
    ],
-   "last_price": 4381.89990234375
+   "last_price": 4351.5
   },
   "MCX.NS": {
    "qty": 13,
@@ -78,7 +78,7 @@
     "2026-12-15",
     3963.0
    ],
-   "last_price": 3977.39990234375
+   "last_price": 3955.0
   },
   "GLAND.NS": {
    "qty": 14,
@@ -87,9 +87,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-15",
-    3340.60009765625
+    3355.39990234375
    ],
-   "last_price": 3329.89990234375
+   "last_price": 3328.10009765625
   },
   "LAURUSLABS.NS": {
    "qty": 20,
@@ -100,7 +100,7 @@
     "2026-12-15",
     2826.5
    ],
-   "last_price": 2837.60009765625
+   "last_price": 2662.0
   },
   "ATHERENERG.NS": {
    "qty": 24,
@@ -111,7 +111,7 @@
     "2026-12-15",
     2061.0
    ],
-   "last_price": 2052.5
+   "last_price": 2050.10009765625
   },
   "SAILIFE.NS": {
    "qty": 27,
@@ -120,9 +120,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-15",
-    2029.5
+    2076.300048828125
    ],
-   "last_price": 2072.39990234375
+   "last_price": 2068.800048828125
   },
   "AETHER.NS": {
    "qty": 29,
@@ -133,7 +133,7 @@
     "2026-12-15",
     1889.699951171875
    ],
-   "last_price": 1923.300048828125
+   "last_price": 1922.199951171875
   },
   "SONACOMS.NS": {
    "qty": 54,
@@ -144,7 +144,7 @@
     "2026-12-15",
     999.0
    ],
-   "last_price": 977.1500244140625
+   "last_price": 981.0
   },
   "BBOX.NS": {
    "qty": 52,
@@ -155,7 +155,7 @@
     "2026-12-15",
     1021.3499755859375
    ],
-   "last_price": 1030.5
+   "last_price": 1039.449951171875
   },
   "HONASA.NS": {
    "qty": 97,
@@ -164,9 +164,9 @@
    "last_buy": "2026-11-16T09:30:44+05:30",
    "ref": [
     "2026-12-15",
-    529.6500244140625
+    525.0499877929688
    ],
-   "last_price": 532.8499755859375
+   "last_price": 527.8499755859375
   },
   "BHEL.NS": {
    "qty": 115,
@@ -177,7 +177,7 @@
     "2026-12-15",
     433.79998779296875
    ],
-   "last_price": 442.29998779296875
+   "last_price": 447.04998779296875
   },
   "KARURVYSYA.NS": {
    "qty": 128,
@@ -188,7 +188,7 @@
     "2026-12-15",
     321.3999938964844
    ],
-   "last_price": 321.70001220703125
+   "last_price": 322.54998779296875
   },
   "CUPID.NS": {
    "qty": 135,
@@ -199,7 +199,7 @@
     "2026-12-15",
     442.25
    ],
-   "last_price": 450.25
+   "last_price": 445.8999938964844
   },
   "FEDERALBNK.NS": {
    "qty": 137,
@@ -210,7 +210,7 @@
     "2026-12-15",
     350.25
    ],
-   "last_price": 347.3999938964844
+   "last_price": 344.5
   },
   "WELSPUNLIV.NS": {
    "qty": 201,
@@ -221,7 +221,7 @@
     "2026-12-15",
     291.1000061035156
    ],
-   "last_price": 286.5
+   "last_price": 286.20001220703125
   }
  },
  "trades": [
@@ -534,6 +534,12 @@
    "value": 1083406.53,
    "pct": 8.341,
    "benchmark_pct": 0.376
+  },
+  {
+   "time": "2026-12-16T21:05:50+05:30",
+   "value": 1078988.54,
+   "pct": 7.899,
+   "benchmark_pct": 0.182
   }
  ],
  "last_rebalance": "2026-12",
@@ -989,9 +995,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 24030.0,
-   "price": 25560.0,
-   "value": 51120.0,
-   "pnl_pct": 6.37
+   "price": 25265.0,
+   "value": 50530.0,
+   "pnl_pct": 5.14
   },
   {
    "ticker": "CRAFTSMAN",
@@ -1011,9 +1017,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 10086.5,
-   "price": 11634.0,
-   "value": 46536.0,
-   "pnl_pct": 15.34
+   "price": 11689.0,
+   "value": 46756.0,
+   "pnl_pct": 15.89
   },
   {
    "ticker": "SANSERA",
@@ -1022,9 +1028,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 4688.8,
-   "price": 5260.1,
-   "value": 52601.0,
-   "pnl_pct": 12.18
+   "price": 5271.7,
+   "value": 52717.0,
+   "pnl_pct": 12.43
   },
   {
    "ticker": "ACUTAAS",
@@ -1033,9 +1039,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 4054.7,
-   "price": 4207.4,
-   "value": 50488.8,
-   "pnl_pct": 3.77
+   "price": 4205.0,
+   "value": 50460.0,
+   "pnl_pct": 3.71
   },
   {
    "ticker": "CPPLUS",
@@ -1044,9 +1050,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 4056.0,
-   "price": 4381.9,
-   "value": 52582.8,
-   "pnl_pct": 8.04
+   "price": 4351.5,
+   "value": 52218.0,
+   "pnl_pct": 7.29
   },
   {
    "ticker": "MCX",
@@ -1055,9 +1061,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 3727.0,
-   "price": 3977.4,
-   "value": 51706.2,
-   "pnl_pct": 6.72
+   "price": 3955.0,
+   "value": 51415.0,
+   "pnl_pct": 6.12
   },
   {
    "ticker": "GLAND",
@@ -1066,9 +1072,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 3393.9,
-   "price": 3329.9,
-   "value": 46618.6,
-   "pnl_pct": -1.89
+   "price": 3328.1,
+   "value": 46593.4,
+   "pnl_pct": -1.94
   },
   {
    "ticker": "LAURUSLABS",
@@ -1077,9 +1083,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 2414.2,
-   "price": 2837.6,
-   "value": 56752.0,
-   "pnl_pct": 17.54
+   "price": 2662.0,
+   "value": 53240.0,
+   "pnl_pct": 10.26
   },
   {
    "ticker": "ATHERENERG",
@@ -1088,9 +1094,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 1992.4,
-   "price": 2052.5,
-   "value": 49260.0,
-   "pnl_pct": 3.02
+   "price": 2050.1,
+   "value": 49202.4,
+   "pnl_pct": 2.9
   },
   {
    "ticker": "SAILIFE",
@@ -1099,9 +1105,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 1793.06,
-   "price": 2072.4,
-   "value": 55954.8,
-   "pnl_pct": 15.58
+   "price": 2068.8,
+   "value": 55857.6,
+   "pnl_pct": 15.38
   },
   {
    "ticker": "AETHER",
@@ -1110,9 +1116,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 1700.0,
-   "price": 1923.3,
-   "value": 55775.7,
-   "pnl_pct": 13.14
+   "price": 1922.2,
+   "value": 55743.8,
+   "pnl_pct": 13.07
   },
   {
    "ticker": "SONACOMS",
@@ -1121,9 +1127,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 919.7,
-   "price": 977.15,
-   "value": 52766.1,
-   "pnl_pct": 6.25
+   "price": 981.0,
+   "value": 52974.0,
+   "pnl_pct": 6.67
   },
   {
    "ticker": "BBOX",
@@ -1132,9 +1138,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 948.12,
-   "price": 1030.5,
-   "value": 53586.0,
-   "pnl_pct": 8.69
+   "price": 1039.45,
+   "value": 54051.4,
+   "pnl_pct": 9.63
   },
   {
    "ticker": "HONASA",
@@ -1143,9 +1149,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 511.8,
-   "price": 532.85,
-   "value": 51686.45,
-   "pnl_pct": 4.11
+   "price": 527.85,
+   "value": 51201.45,
+   "pnl_pct": 3.14
   },
   {
    "ticker": "BHEL",
@@ -1154,9 +1160,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 431.65,
-   "price": 442.3,
-   "value": 50864.5,
-   "pnl_pct": 2.47
+   "price": 447.05,
+   "value": 51410.75,
+   "pnl_pct": 3.57
   },
   {
    "ticker": "KARURVYSYA",
@@ -1165,9 +1171,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 386.4,
-   "price": 321.7,
-   "value": 41177.6,
-   "pnl_pct": -16.74
+   "price": 322.55,
+   "value": 41286.4,
+   "pnl_pct": -16.52
   },
   {
    "ticker": "CUPID",
@@ -1176,9 +1182,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 367.35,
-   "price": 450.25,
-   "value": 60783.75,
-   "pnl_pct": 22.57
+   "price": 445.9,
+   "value": 60196.5,
+   "pnl_pct": 21.38
   },
   {
    "ticker": "FEDERALBNK",
@@ -1187,9 +1193,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 362.1,
-   "price": 347.4,
-   "value": 47593.8,
-   "pnl_pct": -4.06
+   "price": 344.5,
+   "value": 47196.5,
+   "pnl_pct": -4.86
   },
   {
    "ticker": "WELSPUNLIV",
@@ -1198,9 +1204,9 @@
    "bought_at": "2026-11-16T09:30:44+05:30",
    "last_buy": "2026-11-16T09:30:44+05:30",
    "avg_price": 247.36,
-   "price": 286.5,
-   "value": 57586.5,
-   "pnl_pct": 15.82
+   "price": 286.2,
+   "value": 57526.2,
+   "pnl_pct": 15.7
   }
  ],
  "model": {
@@ -1236,10 +1242,10 @@
   "description": "The bot picks from the Nifty MidSmallcap 400 index. From the stocks in an uptrend it holds the 20 with the biggest 12-month rise. A third of the holdings is reviewed each month, so every stock is re-checked once a quarter. Idle cash is assumed to earn 6% a year, as in a liquid fund. No trading fees are charged. Prices from Yahoo Finance (may be delayed ~15 min).",
   "listed": 2391
  },
- "updated_at": "2026-12-16T10:13:14+05:30",
+ "updated_at": "2026-12-16T21:05:50+05:30",
  "demo": false,
  "interest_earned": 194.42139333908673,
- "dividends_earned": 7314.260971069323,
+ "dividends_earned": 7760.464523315422,
  "dividends": [
   {
    "day": "2026-11-17",
@@ -1324,6 +1330,13 @@
    "qty": 52,
    "per_share": 10.65,
    "cash": 553.8
+  },
+  {
+   "day": "2026-12-16",
+   "ticker": "HONASA",
+   "qty": 97,
+   "per_share": 4.6,
+   "cash": 446.2
   }
  ],
  "adjustments": [
