@@ -554,12 +554,6 @@
    "benchmark_pct": 0.03
   },
   {
-   "time": "2026-12-22T17:29:52+05:30",
-   "value": 1087080.95,
-   "pct": 8.708,
-   "benchmark_pct": -0.739
-  },
-  {
    "time": "2026-12-22T22:59:53+05:30",
    "value": 1087080.95,
    "pct": 8.708,
@@ -597,6 +591,12 @@
   },
   {
    "time": "2026-12-29T18:29:13+05:30",
+   "value": 1085898.59,
+   "pct": 8.59,
+   "benchmark_pct": -1.029
+  },
+  {
+   "time": "2026-12-29T23:23:11+05:30",
    "value": 1085898.59,
    "pct": 8.59,
    "benchmark_pct": -1.029
@@ -1302,7 +1302,7 @@
   "description": "The bot picks from the Nifty MidSmallcap 400 index. From the stocks in an uptrend it holds the 20 with the biggest 12-month rise. A third of the holdings is reviewed each month, so every stock is re-checked once a quarter. Idle cash is assumed to earn 6% a year, as in a liquid fund. No trading fees are charged. Prices from Yahoo Finance (may be delayed ~15 min).",
   "listed": 2391
  },
- "updated_at": "2026-12-29T18:29:13+05:30",
+ "updated_at": "2026-12-29T23:23:11+05:30",
  "demo": false,
  "interest_earned": 288.52348339518227,
  "dividends_earned": 8832.46452331542,
