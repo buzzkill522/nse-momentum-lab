@@ -151,49 +151,77 @@
    "avg_price": 25210.0,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 25210.0
+   "last_price": 25210.0,
+   "ref": [
+    "2026-12-31",
+    25670.0
+   ]
   },
   "GLAND.NS": {
    "qty": 16,
    "avg_price": 3378.300048828125,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 3378.300048828125
+   "last_price": 3378.300048828125,
+   "ref": [
+    "2026-12-31",
+    3377.0
+   ]
   },
   "COFORGE.NS": {
    "qty": 23,
    "avg_price": 2271.199951171875,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 2271.199951171875
+   "last_price": 2271.199951171875,
+   "ref": [
+    "2026-12-31",
+    2290.0
+   ]
   },
   "ACE.NS": {
    "qty": 40,
    "avg_price": 1335.0999755859375,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 1335.0999755859375
+   "last_price": 1335.0999755859375,
+   "ref": [
+    "2026-12-31",
+    1359.0
+   ]
   },
   "ANTHEM.NS": {
    "qty": 52,
    "avg_price": 1041.0999755859375,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 1041.0999755859375
+   "last_price": 1041.0999755859375,
+   "ref": [
+    "2026-12-31",
+    1063.5
+   ]
   },
   "IGIL.NS": {
    "qty": 115,
    "avg_price": 471.70001220703125,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 471.70001220703125
+   "last_price": 471.70001220703125,
+   "ref": [
+    "2026-12-31",
+    457.8500061035156
+   ]
   },
   "MEESHO.NS": {
    "qty": 188,
    "avg_price": 289.1499938964844,
    "bought_at": "2027-01-01T18:37:08+05:30",
    "last_buy": "2027-01-01T18:37:08+05:30",
-   "last_price": 289.1499938964844
+   "last_price": 289.1499938964844,
+   "ref": [
+    "2026-12-31",
+    277.95001220703125
+   ]
   }
  },
  "trades": [
@@ -1020,6 +1048,12 @@
    "value": 1089339.2,
    "pct": 8.934,
    "benchmark_pct": -1.522
+  },
+  {
+   "time": "2027-01-01T23:36:09+05:30",
+   "value": 1089339.2,
+   "pct": 8.934,
+   "benchmark_pct": -1.522
   }
  ],
  "last_rebalance": "2027-01",
@@ -1728,7 +1762,7 @@
   "description": "The bot picks from the Nifty MidSmallcap 400 index. From the stocks in an uptrend it holds the 20 calmest stocks among the top third by 6-month rise. Stocks are re-picked monthly. At most 4 stocks may come from one industry. It invests less when the market is unusually jumpy (checked weekly). Idle cash is assumed to earn 6% a year, as in a liquid fund. No trading fees are charged. Prices from Yahoo Finance (may be delayed ~15 min).",
   "listed": 2391
  },
- "updated_at": "2027-01-01T18:37:08+05:30",
+ "updated_at": "2027-01-01T23:36:09+05:30",
  "demo": false,
  "interest_earned": 948.2346567780877,
  "dividends_earned": 11899.38545227049,
